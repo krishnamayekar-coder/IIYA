@@ -1,0 +1,47 @@
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+brew install portaudio
+pip install -r requirements.txt
+
+pip install pipwin
+pipwin install pyaudio
+
+python -m app.main
+
+
+
+
+
+
+
+
+
+
+
+
+Why this structure scales well
+✅ Easy to add new actions
+✅ Multiple agents later (planner, executor, reviewer)
+✅ Memory is pluggable (vector DB later)
+✅ Can add:
+Browser control
+Jira / GitHub actions
+File system control
+Autonomous task planning
+This is exactly how real AI assistants are built internally.
+
+
+🔜 Next upgrades I strongly recommend
+Wake word detection
+Real-time mic streaming
+Tool-use planning agent
+Permission sandboxing
+GUI tray app
+If you want, next I can:
+Convert this into a real-time streaming version
+Add task planner agent
+Integrate Jira / GitHub automation
+Add voice interruption (“stop”, “wait”)
+Just tell me what’s next 🔥

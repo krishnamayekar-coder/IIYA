@@ -1,0 +1,6 @@
+openai
+python-dotenv
+pyaudio
+faster-whisper
+sqlite-utils
+requests
